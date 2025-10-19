@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Eu Te Amo</title>
+  <style>
+    body {
+      margin:0;
+      font-family: "Georgia", serif;
+      background: radial-gradient(circle at 20% 10%, rgba(255,255,255,0.06), rgba(0,0,0,0) 20%),
+                  linear-gradient(180deg,#ffd6e6 0%, #ffb6d5 100%);
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px;
+      box-sizing:border-box;
+    }
+    .card {
+      width:100%;
+      max-width:720px;
+      background: white;
+      border-radius:16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      overflow:hidden;
+      text-align:center;
+      padding-bottom:28px;
+    }
+    .hearts {
+      position:relative;
+      padding:28px;
+      background-image:
+        radial-gradient(circle at 10% 20%, rgba(255,255,255,0.06), rgba(0,0,0,0) 20%),
+        radial-gradient(circle at 80% 80%, rgba(255,255,255,0.04), rgba(0,0,0,0) 18%);
+    }
+    /* decorative hearts using pseudo-elements */
+    .hearts:before, .hearts:after {
+      content: "";
+      position: absolute;
+      width: 120%;
+      height: 120%;
+      left: -10%;
+      top: -10%;
+      background-image: 
+        radial-gradient(circle at 10% 10%, rgba(255,0,102,0.06) 0 8%, transparent 9%),
+        radial-gradient(circle at 80% 30%, rgba(255,0,102,0.05) 0 5%, transparent 6%),
+        radial-gradient(circle at 60% 80%, rgba(255,0,102,0.04) 0 6%, transparent 7%);
+      pointer-events:none;
+      z-index:0;
+    }
+    .content {
+      position: relative;
+      z-index:1;
+    }
+    .photo {
+      width: calc(100% - 56px);
+      max-height:640px;
+      object-fit:contain;
+      border-radius:8px;
+      display:block;
+      margin: 0 auto;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    }
+    h1 {
+      margin:18px 0 8px;
+      font-size:28px;
+      letter-spacing:1px;
+      color:#c2145a;
+    }
+    p.declaration {
+      margin:0;
+      font-size:20px;
+      color:#333;
+      font-weight:600;
+    }
+    footer {
+      margin-top:12px;
+      font-size:12px;
+      color:#8b8b8b;
+    }
+    @media (max-width:480px){
+      .card{ padding-bottom:20px; }
+      h1{ font-size:22px; }
+      p.declaration{ font-size:18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="hearts">
+      <div class="content">
+        <img src="10.png" alt="As Dez Leis Patagônicas" class="photo">
+        <h1>EU TE AMO</h1>
+        <p class="declaration">Esta página foi criada especialmente para você ❤️</p>
+      </div>
+    </div>
+    <footer>Abra esta página com um navegador (desktop ou celular). Escaneie o QR Code que eu te fornecer após hospedar.</footer>
+  </div>
+</body>
+</html>
